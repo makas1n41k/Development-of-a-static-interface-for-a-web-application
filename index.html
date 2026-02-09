@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PulseVote — Опитування</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar navbar-light bg-white bg-opacity-75 sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand-title" href="index.html">PulseVote</a>
+      <div class="navbar-collapse d-flex">
+        <ul class="navbar-nav ms-auto flex-row gap-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Опитування</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Про додаток</a></li>
+          <li class="nav-item"><a class="nav-link" href="profile.html">Профіль</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Вхід</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Реєстрація</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <section class="hero p-4 p-md-5 mb-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <p class="section-title mb-2">Робоча сторінка</p>
+          <h1 class="brand-title display-5">Створи опитування за 60 секунд</h1>
+          <p class="lead">PulseVote — сервіс для швидких опитувань у навчальних групах, командах та спільнотах. Збирай відповіді, аналізуй тенденції, ділись результатами.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill badge-soft">Опитування</span>
+            <span class="badge rounded-pill badge-soft">Аналітика</span>
+            <span class="badge rounded-pill badge-soft">Командна робота</span>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card p-4">
+            <h5 class="brand-title mb-3">Швидке опитування</h5>
+            <label class="form-label">Питання</label>
+            <input class="form-control mb-3" value="Який формат занять ти обираєш цього семестру?" />
+            <div class="poll-option mb-2">Очні заняття</div>
+            <div class="poll-option mb-2">Змішаний формат</div>
+            <div class="poll-option mb-3">Онлайн формат</div>
+            <button class="btn btn-primary w-100">Опублікувати</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="row g-4">
+      <div class="col-lg-8">
+        <div class="card p-4 h-100">
+          <p class="section-title mb-2">Конструктор</p>
+          <h3 class="brand-title">Створення нового опитування</h3>
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Назва опитування</label>
+              <input class="form-control" placeholder="Наприклад, Харчові вподобання групи" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Опис</label>
+              <textarea class="form-control" rows="3" placeholder="Коротко поясніть мету опитування"></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Питання</label>
+              <input class="form-control" placeholder="Скільки кави ви п'єте за день?" />
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-md-6"><input class="form-control" placeholder="Варіант 1" /></div>
+              <div class="col-md-6"><input class="form-control" placeholder="Варіант 2" /></div>
+              <div class="col-md-6"><input class="form-control" placeholder="Варіант 3" /></div>
+              <div class="col-md-6"><input class="form-control" placeholder="Варіант 4" /></div>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn btn-primary">Зберегти опитування</button>
+              <button class="btn btn-outline-secondary">Скасувати</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card p-4 mb-4">
+          <p class="section-title mb-2">Активні опитування</p>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              Атмосфера в аудиторії
+              <span class="badge bg-primary rounded-pill">32</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              Формат консультацій
+              <span class="badge bg-primary rounded-pill">18</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              Тема наступного воркшопу
+              <span class="badge bg-primary rounded-pill">54</span>
+            </li>
+          </ul>
+        </div>
+        <div class="card p-4">
+          <p class="section-title mb-2">Аналітика</p>
+          <div class="mb-3">
+            <small class="text-muted">Загальна кількість відповідей</small>
+            <h3 class="brand-title">1 248</h3>
+          </div>
+          <div class="mb-3">
+            <small class="text-muted">Середній час відповіді</small>
+            <h5 class="brand-title">38 сек</h5>
+          </div>
+          <button class="btn btn-outline-primary w-100">Переглянути звіт</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer py-4 mt-5 bg-white bg-opacity-75">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>© 2026 PulseVote. Навчальний проєкт.</span>
+      <span>Контакти: shewchenko.maxym@lll.kpi.ua</span>
+    </div>
+  </footer>
+
+  
+</body>
+</html>
